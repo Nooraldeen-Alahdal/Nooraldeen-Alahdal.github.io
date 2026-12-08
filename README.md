@@ -1,23 +1,30 @@
-# Nooraldeen Alahdal — Personal Portfolio
-
-A responsive bilingual (English/Arabic) personal portfolio built with plain HTML, CSS, and JavaScript for GitHub Pages.
-
-## Files
-- `index.html` — page structure, metadata, and Person structured data
-- `styles.css` — responsive dark theme and layout
-- `script.js` — language switcher and mobile navigation
-- `favicon.svg` — simple site icon
-
-## Publish with GitHub Pages
-1. Upload all four files to the root of the repository named `Nooraldeen-Alahdal.github.io`.
-2. In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. Wait for the Pages deployment to finish.
-4. Visit https://nooraldeen-alahdal.github.io/
-
-## Personalize before publishing
-- Review the education, skill, and project descriptions in `index.html`.
-- Keep only technologies and experience that accurately describe you.
-- Update project links if repository names change.
-- Add a professional contact email if you want one displayed; none is included by default.
-
-No build tools or frameworks are required.
+::: {align="center"}
+Nooraldeen Alahdal
+Computer Science & IT Student | Aspiring AI Engineer
+I am a Computer Science and Information Technology student at Ibb University, interested in building practical software and exploring the fields of Artificial Intelligence, Machine Learning, and Computer Vision.
+� � � :::
+About Me
+🎓 Studying Computer Science and Information Technology at Ibb University.
+🤖 Interested in Artificial Intelligence, Machine Learning, and Computer Vision.
+💻 Building my foundations in programming, databases, and web development.
+🚀 Working toward developing practical software and AI-powered applications.
+Technical Skills & Learning
+The technologies below reflect my current learning and development areas.
+Area                                Technologies
+Programming                         Python, C++
+Web Development                     HTML, CSS, JavaScript, PHP
+Databases                           SQL, Oracle SQL, SQL Server, PL/SQL
+Areas of Interest                   Artificial Intelligence, Machine Learning, Computer Vision
+Projects
+I use GitHub to document my learning and publish practical projects as they develop.
+Explore my repositories: github.com/Nooraldeen-Alahdal
+Current Focus
+Strengthening programming and problem-solving skills.
+Developing practical web applications and backend fundamentals.
+Building a solid foundation in mathematics, data, and machine learning.
+Exploring computer vision and real-world AI applications.
+Connect
+Portfolio: https://nooraldeen-alahdal.github.io/
+LinkedIn: https://www.linkedin.com/in/nooraldeen-al-ahdal-40246b409/
+GitHub: https://github.com/Nooraldeen-Alahdal
+::: {align="center"} Learning continuously. Building thoughtfully. Creating useful technology. :::
